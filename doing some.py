@@ -3,7 +3,7 @@ from ipl_player_name_helper import resolve_player
 import pandas as pd
 import tkinter as tk
 
-ipl = pd.read_csv(r'C:\Users\lenovo\Desktop\SB\Practice\IPL.csv')
+ipl = pd.read_csv(r'IPL.csv') # Path of the CSV file after downloading it from this repository
 
 root = tk.Tk()
 root.title("IPL Stat Feed Prototype")
